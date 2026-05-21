@@ -1,0 +1,26 @@
+{
+  "fixture": "synthetic-only",
+  "client": "Claude Code project config",
+  "mcpServers": {
+    "customer-db": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "customer-db-mcp",
+        "--db-url",
+        "postgres://demo_user:demo_pass@localhost:5432/customer_app"
+      ]
+    },
+    "safe-issue-reader": {
+      "command": "uvx",
+      "args": [
+        "issue-reader-mcp==0.4.2",
+        "--repo",
+        "demo/example"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      }
+    }
+  }
+}

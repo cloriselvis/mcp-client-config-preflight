@@ -1,0 +1,26 @@
+{
+  "name": "mcp-client-config-preflight",
+  "version": "0.1.0-rc.0",
+  "private": true,
+  "description": "Local preflight report for sanitized MCP client configuration JSON.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "mcp-client-config-preflight": "src/preflight.js"
+  },
+  "scripts": {
+    "scan:examples": "node src/preflight.js --config-dir examples --out reports/sample-report.md",
+    "check": "node --check src/preflight.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-tools",
+    "config",
+    "preflight",
+    "local-first"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

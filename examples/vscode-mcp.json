@@ -1,0 +1,20 @@
+{
+  "fixture": "synthetic-only",
+  "client": "VS Code",
+  "servers": {
+    "internal-api": {
+      "type": "http",
+      "url": "https://mcp.internal.example.invalid",
+      "headers": {
+        "Authorization": "Bearer sk-SYNTHETIC_EXAMPLE_TOKEN_DO_NOT_USE"
+      }
+    },
+    "local-docs": {
+      "command": "node",
+      "args": [
+        "./tools/local-docs-mcp.js",
+        "--read-only"
+      ]
+    }
+  }
+}

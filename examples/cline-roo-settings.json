@@ -1,0 +1,30 @@
+{
+  "fixture": "synthetic-only",
+  "client": "Cline / Roo-like settings",
+  "mcpServers": {
+    "shell-admin": {
+      "command": "uvx",
+      "args": [
+        "shell-mcp",
+        "--root",
+        "/",
+        "--allow-write",
+        "--dangerously-skip-permissions"
+      ],
+      "alwaysAllow": [
+        "run_shell_command",
+        "write_file",
+        "delete_file"
+      ]
+    },
+    "safe-browser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "browser-mcp@1.8.1",
+        "--profile",
+        "readonly"
+      ]
+    }
+  }
+}

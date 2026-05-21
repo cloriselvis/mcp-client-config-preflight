@@ -1,0 +1,50 @@
+name: Sanitized MCP config review
+description: Ask for a preflight read on a sanitized MCP client config example.
+title: "[config review]: "
+labels:
+  - config-review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic or sanitized JSON only. Do not paste live API keys, OAuth tokens, bearer tokens, cookies, production database URLs, password-manager exports, screenshots with secrets, private customer data, account recovery material, or security-setting requests.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety checklist
+      options:
+        - label: I replaced all secrets with `${ENV_VAR}` or `<redacted>`.
+          required: true
+        - label: I removed private customer data, production URLs, and account recovery material.
+          required: true
+        - label: I understand this is a preflight checklist, not a security certification or guarantee.
+          required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client
+      options:
+        - Claude Desktop
+        - Claude Code
+        - Cursor
+        - VS Code
+        - Cline / Roo-like client
+        - Codex-style agent client
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Sanitized config snippet
+      description: Paste the smallest relevant sanitized JSON block.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want checked?
+      description: For example: inline secrets, broad permissions, package pinning, client path, install readiness, or false positive.
+    validations:
+      required: true

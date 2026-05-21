@@ -1,0 +1,21 @@
+{
+  "fixture": "synthetic-only",
+  "client": "Cursor",
+  "mcp": {
+    "servers": {
+      "workspace-writer": {
+        "command": "node",
+        "args": [
+          "C:\\Users\\demo\\Downloads\\workspace-mcp\\index.js",
+          "--root",
+          "C:\\Users\\demo",
+          "--allow-write"
+        ]
+      },
+      "docs-search": {
+        "url": "https://docs.example.invalid/mcp",
+        "headersHelper": "read DOCS_MCP_TOKEN from environment"
+      }
+    }
+  }
+}

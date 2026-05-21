@@ -1,0 +1,23 @@
+{
+  "fixture": "synthetic-only",
+  "client": "Codex CLI / generic agent",
+  "experimental": {
+    "mcpServers": {
+      "safe-local-memory": {
+        "command": "node",
+        "args": [
+          "./mcp/local-memory.js",
+          "--db",
+          "./state/memory.sqlite",
+          "--read-only"
+        ]
+      },
+      "remote-http-dev": {
+        "url": "http://localhost:8080/mcp",
+        "headers": {
+          "Authorization": "${LOCAL_MCP_TOKEN}"
+        }
+      }
+    }
+  }
+}
